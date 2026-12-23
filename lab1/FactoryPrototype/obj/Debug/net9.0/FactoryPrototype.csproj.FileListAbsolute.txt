@@ -1,0 +1,14 @@
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\bin\Debug\net9.0\FactoryPrototype.exe
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\bin\Debug\net9.0\FactoryPrototype.deps.json
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\bin\Debug\net9.0\FactoryPrototype.runtimeconfig.json
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\bin\Debug\net9.0\FactoryPrototype.dll
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\bin\Debug\net9.0\FactoryPrototype.pdb
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.AssemblyInfoInputs.cache
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.AssemblyInfo.cs
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.csproj.CoreCompileInputs.cache
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.dll
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\refint\FactoryPrototype.dll
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.pdb
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\FactoryPrototype.genruntimeconfig.cache
+C:\Users\Student-226\Desktop\lab1\FactoryPrototype\obj\Debug\net9.0\ref\FactoryPrototype.dll
