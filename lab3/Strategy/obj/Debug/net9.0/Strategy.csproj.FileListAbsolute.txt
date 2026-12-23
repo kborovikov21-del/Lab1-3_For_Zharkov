@@ -1,0 +1,14 @@
+C:\Users\Student-226\Desktop\lab3\Strategy\bin\Debug\net9.0\Strategy.exe
+C:\Users\Student-226\Desktop\lab3\Strategy\bin\Debug\net9.0\Strategy.deps.json
+C:\Users\Student-226\Desktop\lab3\Strategy\bin\Debug\net9.0\Strategy.runtimeconfig.json
+C:\Users\Student-226\Desktop\lab3\Strategy\bin\Debug\net9.0\Strategy.dll
+C:\Users\Student-226\Desktop\lab3\Strategy\bin\Debug\net9.0\Strategy.pdb
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.AssemblyInfoInputs.cache
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.AssemblyInfo.cs
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.csproj.CoreCompileInputs.cache
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.dll
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\refint\Strategy.dll
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.pdb
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\Strategy.genruntimeconfig.cache
+C:\Users\Student-226\Desktop\lab3\Strategy\obj\Debug\net9.0\ref\Strategy.dll
